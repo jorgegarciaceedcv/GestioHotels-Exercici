@@ -338,7 +338,6 @@ public static void inicialitzarPreus() {
     static void mostrarDadesReserva(int codi) {
         ArrayList<String> dadesReserva = reserves.get(codi);
 
-        System.out.println("Codi de reserva: " + codi);
         System.out.println("Tipus d'habitació: " + dadesReserva.get(0));
 
         float preuTotal = Float.parseFloat(dadesReserva.get(1));
@@ -356,6 +355,7 @@ public static void inicialitzarPreus() {
         } else {
             System.out.println("Cap");
         }
+        System.out.println("Codi de reserva: " + codi);
     }
 
     static int llegirEnter(String missatge) {
